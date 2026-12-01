@@ -1,9 +1,8 @@
-package org.iesalandalus.programacion.tallermecanico.modelo.negocio.ficheros.mysql;
+package org.iesalandalus.programacion.tallermecanico.modelo.negocio.mysql;
 
 import org.iesalandalus.programacion.tallermecanico.modelo.TallerMecanicoExcepcion;
 import org.iesalandalus.programacion.tallermecanico.modelo.dominio.Vehiculo;
 import org.iesalandalus.programacion.tallermecanico.modelo.negocio.IVehiculos;
-import org.iesalandalus.programacion.tallermecanico.modelo.negocio.ficheros.json.Clientes;
 
 import java.util.List;
 
