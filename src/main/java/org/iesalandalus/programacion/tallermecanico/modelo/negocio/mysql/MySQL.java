@@ -7,7 +7,7 @@ import java.sql.SQLException;
 public class MySQL {
     // Conexión a la base de datos con los datos:
     private static final String HOST = "54.226.127.165:3306";
-    private static final String BBDD = "tallermecanico";
+    private static final String BBDD = "tallerMecanico";
     private static final String USUARIO = "root";
     private static final String CONTRASENA = "root";
 

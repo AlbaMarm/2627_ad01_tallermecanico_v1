@@ -46,7 +46,7 @@ public class Trabajos implements ITrabajos {
 
         // creo revision o mecanico según tipo
         Trabajo trabajo;
-        if (filas.getString("tipo").equals("MECANICO")){
+        if (filas.getString("tipo").equals(TipoTrabajo.MECANICO.toString())){
             trabajo = new Mecanico(cliente, vehiculo, fechaInicio);
         } else {
             trabajo = new Revision(cliente, vehiculo, fechaInicio);
@@ -205,7 +205,7 @@ public class Trabajos implements ITrabajos {
             sentencia.setString(1, trabajo.getCliente().getDni());
             sentencia.setString(2, trabajo.getVehiculo().matricula());
             sentencia.setDate(3, Date.valueOf(trabajo.getFechaInicio()));
-            sentencia.setString(4, TipoTrabajo.get(trabajo).name());
+            sentencia.setString(4, TipoTrabajo.get(trabajo).toString());
             sentencia.executeUpdate();
         } catch (SQLException e) {
             throw new TallerMecanicoExcepcion("No se puede insertar el trabajo: " + e.getMessage());
